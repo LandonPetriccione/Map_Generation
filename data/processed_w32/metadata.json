@@ -1,0 +1,264 @@
+{
+  "format": "integer tile grids: (samples, grid_height, window_width)",
+  "sources": [
+    {
+      "path": "C:\\Users\\Landon\\Documents\\ChatGPT\\ML_Project\\data\\raw\\vglc_smb",
+      "namespace": "source_1_vglc_smb",
+      "level_count": 15,
+      "manifest": {
+        "dataset": "The Video Game Level Corpus (VGLC), Super Mario Bros / Processed",
+        "source_url": "https://github.com/TheVGLC/TheVGLC/archive/refs/heads/master.zip",
+        "archive_sha256": "3e0932fb5af2b8913173d148710dfacbbdb46261d5ec3457158e5dd798abda14",
+        "fetched_at_utc": "2026-10-09T04:53:17.904108+00:00",
+        "files": [
+          {
+            "file": "mario-1-1.txt",
+            "sha256": "a04d56ae583819ebb39d2205b7322683eabaa2dd4b8b99960ee4243d43de4ac8"
+          },
+          {
+            "file": "mario-1-2.txt",
+            "sha256": "452cc0dacb4f7d694056f7eaaaa92c5c5ad9b01b257dd1d73bb8465f34d80b31"
+          },
+          {
+            "file": "mario-1-3.txt",
+            "sha256": "196f261f587af31bf2d368770821a1c8c6d398c54054323dec75dba8445d79d4"
+          },
+          {
+            "file": "mario-2-1.txt",
+            "sha256": "46b6c852051882baed2e0168e333211d7846c002373d03c3673d3301c00ec3a2"
+          },
+          {
+            "file": "mario-3-1.txt",
+            "sha256": "83375e929561ff0d82b70c50b7dba81de0ab4a550c04244c883d1226b82d68a2"
+          },
+          {
+            "file": "mario-3-3.txt",
+            "sha256": "6f66abf4ba83b4c20aba85702c0404b7aea83d54b650cc067e0f88e5d313a1f8"
+          },
+          {
+            "file": "mario-4-1.txt",
+            "sha256": "f944d7c2e48d2fe07ed0928929fa0440f4d51b9c2f46140a3fbd8416b376bdfe"
+          },
+          {
+            "file": "mario-4-2.txt",
+            "sha256": "d64e001ff96560c99790e39bf4dc6f89c32f2ba70997c73546af12e829338839"
+          },
+          {
+            "file": "mario-5-1.txt",
+            "sha256": "c3e1a89123f87f5e85307e5a90281dd6029a2c110f2beb96d471393e3caf37a2"
+          },
+          {
+            "file": "mario-5-3.txt",
+            "sha256": "ef95a313c041ec54a120d75fc99f0f1372bc8e7666fa3fd1742ac3cc4d600538"
+          },
+          {
+            "file": "mario-6-1.txt",
+            "sha256": "a182dc73ec03c9bd4d608824d89fc65c34f05783572f075b9b13c573496ba008"
+          },
+          {
+            "file": "mario-6-2.txt",
+            "sha256": "2ddf7c1cf3b79048e40e98c0131b39ebacccaf6b4a50b0128b2d22f91f61693c"
+          },
+          {
+            "file": "mario-6-3.txt",
+            "sha256": "316814e64fa2f95b3e6b2dce2eb698672ff9ede3b756c284edbb96e10b60b46a"
+          },
+          {
+            "file": "mario-7-1.txt",
+            "sha256": "4a10eb8eb5651a5064cc36f61b9daec0240d3e646897acddbb28b99856bb9dd9"
+          },
+          {
+            "file": "mario-8-1.txt",
+            "sha256": "5cedb7f364e980d04552a1ebfad122709e528273b7506d8bae84a380d09e7b85"
+          }
+        ]
+      },
+      "requested_split": "random"
+    },
+    {
+      "path": "data\\raw\\original_platformer_samples",
+      "namespace": "source_2_original_platformer_samples",
+      "level_count": 128,
+      "manifest": null,
+      "requested_split": "random"
+    }
+  ],
+  "tile_to_index": {
+    "-": 0,
+    "<": 1,
+    ">": 2,
+    "?": 3,
+    "B": 4,
+    "E": 5,
+    "Q": 6,
+    "S": 7,
+    "X": 8,
+    "[": 9,
+    "]": 10,
+    "b": 11,
+    "o": 12
+  },
+  "grid_height": 14,
+  "window_width": 32,
+  "stride": 1,
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "test_fraction": 0.1,
+  "min_train_windows": 1000,
+  "level_splits": {
+    "test": [
+      "source_1_vglc_smb__mario-1-3",
+      "source_1_vglc_smb__mario-2-1",
+      "source_1_vglc_smb__mario-3-1",
+      "source_2_original_platformer_samples__sample_006",
+      "source_2_original_platformer_samples__sample_011",
+      "source_2_original_platformer_samples__sample_019",
+      "source_2_original_platformer_samples__sample_037",
+      "source_2_original_platformer_samples__sample_065",
+      "source_2_original_platformer_samples__sample_071",
+      "source_2_original_platformer_samples__sample_086",
+      "source_2_original_platformer_samples__sample_091",
+      "source_2_original_platformer_samples__sample_092",
+      "source_2_original_platformer_samples__sample_104",
+      "source_2_original_platformer_samples__sample_115"
+    ],
+    "validation": [
+      "source_1_vglc_smb__mario-1-1",
+      "source_2_original_platformer_samples__sample_010",
+      "source_2_original_platformer_samples__sample_023",
+      "source_2_original_platformer_samples__sample_032",
+      "source_2_original_platformer_samples__sample_058",
+      "source_2_original_platformer_samples__sample_061",
+      "source_2_original_platformer_samples__sample_064",
+      "source_2_original_platformer_samples__sample_067",
+      "source_2_original_platformer_samples__sample_076",
+      "source_2_original_platformer_samples__sample_079",
+      "source_2_original_platformer_samples__sample_101",
+      "source_2_original_platformer_samples__sample_108",
+      "source_2_original_platformer_samples__sample_111",
+      "source_2_original_platformer_samples__sample_113"
+    ],
+    "train": [
+      "source_1_vglc_smb__mario-1-2",
+      "source_1_vglc_smb__mario-3-3",
+      "source_1_vglc_smb__mario-4-1",
+      "source_1_vglc_smb__mario-4-2",
+      "source_1_vglc_smb__mario-5-1",
+      "source_1_vglc_smb__mario-5-3",
+      "source_1_vglc_smb__mario-6-1",
+      "source_1_vglc_smb__mario-6-2",
+      "source_1_vglc_smb__mario-6-3",
+      "source_1_vglc_smb__mario-7-1",
+      "source_1_vglc_smb__mario-8-1",
+      "source_2_original_platformer_samples__sample_001",
+      "source_2_original_platformer_samples__sample_002",
+      "source_2_original_platformer_samples__sample_003",
+      "source_2_original_platformer_samples__sample_004",
+      "source_2_original_platformer_samples__sample_005",
+      "source_2_original_platformer_samples__sample_007",
+      "source_2_original_platformer_samples__sample_008",
+      "source_2_original_platformer_samples__sample_009",
+      "source_2_original_platformer_samples__sample_012",
+      "source_2_original_platformer_samples__sample_013",
+      "source_2_original_platformer_samples__sample_014",
+      "source_2_original_platformer_samples__sample_015",
+      "source_2_original_platformer_samples__sample_016",
+      "source_2_original_platformer_samples__sample_017",
+      "source_2_original_platformer_samples__sample_018",
+      "source_2_original_platformer_samples__sample_020",
+      "source_2_original_platformer_samples__sample_021",
+      "source_2_original_platformer_samples__sample_022",
+      "source_2_original_platformer_samples__sample_024",
+      "source_2_original_platformer_samples__sample_025",
+      "source_2_original_platformer_samples__sample_026",
+      "source_2_original_platformer_samples__sample_027",
+      "source_2_original_platformer_samples__sample_028",
+      "source_2_original_platformer_samples__sample_029",
+      "source_2_original_platformer_samples__sample_030",
+      "source_2_original_platformer_samples__sample_031",
+      "source_2_original_platformer_samples__sample_033",
+      "source_2_original_platformer_samples__sample_034",
+      "source_2_original_platformer_samples__sample_035",
+      "source_2_original_platformer_samples__sample_036",
+      "source_2_original_platformer_samples__sample_038",
+      "source_2_original_platformer_samples__sample_039",
+      "source_2_original_platformer_samples__sample_040",
+      "source_2_original_platformer_samples__sample_041",
+      "source_2_original_platformer_samples__sample_042",
+      "source_2_original_platformer_samples__sample_043",
+      "source_2_original_platformer_samples__sample_044",
+      "source_2_original_platformer_samples__sample_045",
+      "source_2_original_platformer_samples__sample_046",
+      "source_2_original_platformer_samples__sample_047",
+      "source_2_original_platformer_samples__sample_048",
+      "source_2_original_platformer_samples__sample_049",
+      "source_2_original_platformer_samples__sample_050",
+      "source_2_original_platformer_samples__sample_051",
+      "source_2_original_platformer_samples__sample_052",
+      "source_2_original_platformer_samples__sample_053",
+      "source_2_original_platformer_samples__sample_054",
+      "source_2_original_platformer_samples__sample_055",
+      "source_2_original_platformer_samples__sample_056",
+      "source_2_original_platformer_samples__sample_057",
+      "source_2_original_platformer_samples__sample_059",
+      "source_2_original_platformer_samples__sample_060",
+      "source_2_original_platformer_samples__sample_062",
+      "source_2_original_platformer_samples__sample_063",
+      "source_2_original_platformer_samples__sample_066",
+      "source_2_original_platformer_samples__sample_068",
+      "source_2_original_platformer_samples__sample_069",
+      "source_2_original_platformer_samples__sample_070",
+      "source_2_original_platformer_samples__sample_072",
+      "source_2_original_platformer_samples__sample_073",
+      "source_2_original_platformer_samples__sample_074",
+      "source_2_original_platformer_samples__sample_075",
+      "source_2_original_platformer_samples__sample_077",
+      "source_2_original_platformer_samples__sample_078",
+      "source_2_original_platformer_samples__sample_080",
+      "source_2_original_platformer_samples__sample_081",
+      "source_2_original_platformer_samples__sample_082",
+      "source_2_original_platformer_samples__sample_083",
+      "source_2_original_platformer_samples__sample_084",
+      "source_2_original_platformer_samples__sample_085",
+      "source_2_original_platformer_samples__sample_087",
+      "source_2_original_platformer_samples__sample_088",
+      "source_2_original_platformer_samples__sample_089",
+      "source_2_original_platformer_samples__sample_090",
+      "source_2_original_platformer_samples__sample_093",
+      "source_2_original_platformer_samples__sample_094",
+      "source_2_original_platformer_samples__sample_095",
+      "source_2_original_platformer_samples__sample_096",
+      "source_2_original_platformer_samples__sample_097",
+      "source_2_original_platformer_samples__sample_098",
+      "source_2_original_platformer_samples__sample_099",
+      "source_2_original_platformer_samples__sample_100",
+      "source_2_original_platformer_samples__sample_102",
+      "source_2_original_platformer_samples__sample_103",
+      "source_2_original_platformer_samples__sample_105",
+      "source_2_original_platformer_samples__sample_106",
+      "source_2_original_platformer_samples__sample_107",
+      "source_2_original_platformer_samples__sample_109",
+      "source_2_original_platformer_samples__sample_110",
+      "source_2_original_platformer_samples__sample_112",
+      "source_2_original_platformer_samples__sample_114",
+      "source_2_original_platformer_samples__sample_116",
+      "source_2_original_platformer_samples__sample_117",
+      "source_2_original_platformer_samples__sample_118",
+      "source_2_original_platformer_samples__sample_119",
+      "source_2_original_platformer_samples__sample_120",
+      "source_2_original_platformer_samples__sample_121",
+      "source_2_original_platformer_samples__sample_122",
+      "source_2_original_platformer_samples__sample_123",
+      "source_2_original_platformer_samples__sample_124",
+      "source_2_original_platformer_samples__sample_125",
+      "source_2_original_platformer_samples__sample_126",
+      "source_2_original_platformer_samples__sample_127",
+      "source_2_original_platformer_samples__sample_128"
+    ]
+  },
+  "window_counts": {
+    "test": 1166,
+    "validation": 1016,
+    "train": 8596
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "latent_dim": 16,
+  "hidden_channels": 32,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "epochs": 60,
+  "beta": 0.01,
+  "kl_warmup_epochs": 10,
+  "seed": 42
+}

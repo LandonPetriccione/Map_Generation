@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Generated data and experiment artifacts (never commit the VGLC snapshot)
+data/raw/vglc_smb/
+data/interim/
+data/processed/*.npz
+data/processed/*.json
+data/previews/*.png
+!data/**/.gitkeep
+
+# Future training outputs
+artifacts/
+checkpoints/
+runs/
